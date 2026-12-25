@@ -46,7 +46,7 @@ HTML5 | CSS3 | JavaScript
 
 - **Email:** danigulraiz04@gmail.com
 - **LinkedIn:** www.linkedin.com/in/daniyal-gulraiz-459230411
-- **GitHub:** https://daniyalgulraiz.github.io/daniyalgulraiz/
+- **GitHub:** https://github.com/Daniyalgulraiz
 
 ---
 
